@@ -1,9 +1,9 @@
-Welcome to the Digitizer wiki!
+## Welcome to the Digitizer wiki!
 
 Below you can find a step by step instructions on how to use Digitizer.
 
 * Add Digitizer repo to the MATLAB path.
-* Type `Digitizer` on command line.
+* Type `Digitizer` on MATLAB command line.
 * Here is how Digitizer GUI looks like when it loads for the first time.
 ![start up GUI](https://github.com/mnagaoglu/DigitizerWiki/blob/master/start.png)
 * Left click *File* menu and select *Load Image* to load an image or screenshot of a data plot.
